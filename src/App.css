@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-size: 16px; /* Base font size */
+}
+
+.App {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f2f2f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: #333;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Dropdown */
+.dropdown {
+  margin: 2rem 0;
+  padding: 0.75rem 1.5rem;
+  background-color: #f2f2f5;
+  color: #333;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+  border: 2px solid #007BFF;
+  transition: border-color 0.3s ease;
+
+}
+
+.dropdown:focus{
+  outline: none;
+  border-color: #0056b3;
+}
+
+/* Clock */
+.clock {
+  padding: 1rem 1.5rem;
+  background-color: black;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.4rem;
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+/* ==================== MEDIA QUERIES ==================== */
+
+/* Extra small phones (max 480px) */
+@media (max-width: 480px) {
+  .dropdown {
+    font-size: 0.9rem;
+    padding: 0.6rem 1rem;
+    width: 100%; /* full width on small screens */
+    max-width: none;
+  }
+
+  .clock {
+    font-size: 1.2rem;
+    padding: 0.75rem 1rem;
+    width: 100%; /* fit screen width */
+    max-width: none;
+  }
+}
+
+/* Tablets (768px and up) */
+@media (min-width: 768px) {
+  .dropdown {
+    font-size: 1.1rem;
+    max-width: 400px;
+  }
+
+  .clock {
+    font-size: 1.75rem;
+    max-width: 450px;
+  }
+}
+
+/* Laptops (1024px and up) */
+@media (min-width: 1024px) {
+  .dropdown {
+    font-size: 1.2rem;
+    max-width: 500px;
+  }
+
+  .clock {
+    font-size: 2rem;
+    max-width: 500px;
+  }
+}
+
+/* Large desktops (1440px and up) */
+@media (min-width: 1440px) {
+  .dropdown {
+    font-size: 1.3rem;
+  }
+
+  .clock {
+    font-size: 2.2rem;
+    max-width: 600px;
+  }
+}
